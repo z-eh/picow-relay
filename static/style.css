@@ -1,0 +1,126 @@
+body, html {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    padding: 10px 0;
+    background: black;
+    color: white;
+    font-weight: bold;
+    font-size: 24pt;
+    text-align: center;
+}
+
+fieldset {
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+input[type=radio] {
+    width: auto !important;
+}
+
+#loader {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.hidden {
+    display: none;
+}
+
+#menu {
+    background: grey;
+    padding: 2px;
+    text-align: center;
+}
+
+#menu button {
+    padding: 5px 10px;
+    background: lightgray;
+    border: 1px solid white;
+    text-align: center;
+}
+
+#menu button:hover, #menu button.active {
+    background: dodgerblue;
+    color: white;
+}
+
+.page {
+    margin: 10px;
+}
+
+#main {
+    width: 300px;
+    margin: 0 auto;
+}
+
+#config {
+    width: 300px;
+    margin: 0 auto;
+}
+
+#config table {
+    width: 100%;
+    margin: 0 auto;
+}
+
+#config table td:last-child {
+    text-align: right;
+}
+
+#config select, #config input, #config button {
+    width: 125px;
+    text-align: right;
+}
+
+button.btn {
+    border: none;
+    border-radius: 5px;
+    background: dodgerblue;
+    color: white;
+    font-weight: bold;
+    text-align: center !important;
+    padding: 2px;
+    min-width: 100px;
+}
+
+.save-container {
+    text-align: center !important;
+    width: 100%;
+}
+
+.save-container button {
+    width: 80% !important;
+}
+
+#relays {
+    font-size: 18pt;
+    width: 300px;
+    margin: 0 auto;
+}
+
+#relays table {
+    width: 200px;
+    margin: 0 auto;
+}
+
+#relays td {
+    vertical-align: middle;
+}
+
+#relays td:last-child {
+    text-align: right;
+}
+
+#relays button {
+    padding: 0;
+    margin: 0;
+    background-color: transparent;
+    color: black;
+    border: none;
+    font-size: 24pt;
+}
